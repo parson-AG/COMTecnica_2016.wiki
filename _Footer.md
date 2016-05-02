@@ -1,0 +1,1 @@
+&copy; [parson AG](https://www.parson-europe.com)
