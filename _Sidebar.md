@@ -1,0 +1,4 @@
+- [Home]
+- [Prerequisites]
+- [Use case: Napsor]
+- [Exercise files - folder structure]
