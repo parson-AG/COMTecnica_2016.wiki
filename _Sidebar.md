@@ -2,4 +2,4 @@
 - [[Prerequisites]]
 - [[Use case: Napsor]]
 - [[Exercise files - folder structure]]
-- [[Napsor documentation before and after]]
+- [[Napsor documentation: before and after]]
