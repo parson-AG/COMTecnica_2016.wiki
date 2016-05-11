@@ -1,6 +1,6 @@
 # Welcome to the COMTecnica_2016 wiki!
 
-This wiki provides some additional information for the DITA customization workshop. Please download the slides which contain detailed instructions for the exercises: https://github.com/parson-AG/COMTecnica_2016/blob/master/slides/COMTecnica_2016_DITA_Relax_NG_2016-05-12.pdf
+This wiki provides some additional information for the DITA customization workshop. Please download the slides which contain detailed instructions for the exercises: [COMTecnica_2016_DITA_Relax_NG_2016-05-12.pdf](https://github.com/parson-AG/COMTecnica_2016/blob/master/slides/COMTecnica_2016_DITA_Relax_NG_2016-05-12.pdf)
 
 ## Relax, Just Do It 
 ### DITA Customization with RELAX NG
