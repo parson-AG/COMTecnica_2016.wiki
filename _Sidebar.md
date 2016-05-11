@@ -1,5 +1,6 @@
 - [[Home]]
 - [[Prerequisites]]
 - [[Use case: Napsor]]
-- [[Exercise files - folder structure]]
 - [[Napsor documentation: before and after]]
+- [[Napsor customization overview]]
+- [[Exercise files - folder structure]]
